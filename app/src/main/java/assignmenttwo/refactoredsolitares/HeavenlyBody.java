@@ -1,0 +1,38 @@
+package assignmenttwo.refactoredsolitares;
+
+abstract class HeavenlyBody {
+  
+  private String name;
+  private int avgRadiusInKm;
+
+  public HeavenlyBody(String name, int avgRadiusInKm) {
+    setName(name);
+    setAvgRadiusInKm(avgRadiusInKm);
+  }
+
+  public String getName() {
+    return name;
+  }
+
+  private void setName(String newName) {
+    if (newName == null || newName.isEmpty()) {
+      throw new IllegalArgumentException("Name must not be null or empty");
+    }
+    this.name = newName;
+  }
+
+  public int getAvgRadiusInKm() {
+    return avgRadiusInKm;
+  }
+
+  private void setAvgRadiusInKm(int radius) {
+    checkAvgRadiusInKm(radius);
+    this.avgRadiusInKm = radius;
+  }
+
+  abstract void checkAvgRadiusInKm(int radius);
+
+  public String toString() {
+    return name + ", average radius " + avgRadiusInKm + "km";
+  }
+}

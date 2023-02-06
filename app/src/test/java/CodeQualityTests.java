@@ -399,7 +399,7 @@ public class CodeQualityTests {
         + testCases.size() + "\" errors=\"" + errorCount[0] + "\" name=\"" + suiteName + "\">" + ls);
 
     for (TestCase tc : testCases) {
-      file.write("<testcase time=\"0\" name=\"" + tc.name + "\" classname=\"" + tc.className +"\">" + ls);
+      file.write("<testcase time=\"0\" name=\"" + tc.name + "\" classname=\"" + tc.className + "\">" + ls);
       if (tc.failures.size() > 0) {
 
         // combine all messages into one for better printing in gitlab

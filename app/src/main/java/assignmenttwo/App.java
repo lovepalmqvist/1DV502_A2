@@ -4,18 +4,97 @@
 
 package assignmenttwo;
 
-
 /**
  * This is the generated Hello World Greeting App.
  */
 public class App {
 
   private void sunPlanetMoon() {
-  
+
+    assignmenttwo.solitares.Star sun = new assignmenttwo.solitares.Star("Sun", 696342);
+    System.out.println("Solar System:");
+    System.out.println("  " + sun);
+    System.out.println("");
+
+    assignmenttwo.solitares.Planet[] planets = new assignmenttwo.solitares.Planet[] {
+      new assignmenttwo.solitares.Planet("Mercury", 2439),
+      new assignmenttwo.solitares.Planet("Venus", 6051),
+      new assignmenttwo.solitares.Planet("Earth", 6371),
+      new assignmenttwo.solitares.Planet("Mars", 3389),
+      new assignmenttwo.solitares.Planet("Jupiter", 69911),
+      new assignmenttwo.solitares.Planet("Saturn", 58232),
+      new assignmenttwo.solitares.Planet("Uranus", 25362),
+      new assignmenttwo.solitares.Planet("Neptune", 24622)
+    };
+    System.out.println("  Planets:");
+    for (int i = 0; i < planets.length; i++) {
+      System.out.println("    " + planets[i]);
+    }
+    System.out.println("");
+
+    assignmenttwo.solitares.Moon[] moons = new assignmenttwo.solitares.Moon[] {
+      new assignmenttwo.solitares.Moon("Moon", 1737),
+      new assignmenttwo.solitares.Moon("Phobos", 12),
+      new assignmenttwo.solitares.Moon("Io", 1821),
+      new assignmenttwo.solitares.Moon("Europa", 1560),
+      new assignmenttwo.solitares.Moon("Ganymede", 2634),
+      new assignmenttwo.solitares.Moon("Callisto", 2410),
+      new assignmenttwo.solitares.Moon("Mimas", 198),
+      new assignmenttwo.solitares.Moon("Enceladus", 252),
+      new assignmenttwo.solitares.Moon("Tethys", 533),
+      new assignmenttwo.solitares.Moon("Dione", 561),
+      new assignmenttwo.solitares.Moon("Rhea", 764),
+      new assignmenttwo.solitares.Moon("Titan", 2575)
+    };
+    System.out.println("  Some moons:");
+    for (int i = 0; i < moons.length; i++) {
+      System.out.println("    " + moons[i]);
+    }
+    System.out.println("");
   }
 
   private void heavenlyBody() {
 
+    assignmenttwo.refactoredsolitares.Star sun = new assignmenttwo.refactoredsolitares.Star("Sun", 696342);
+    System.out.println("Solar System:");
+    System.out.println("  " + sun);
+    System.out.println("");
+
+    assignmenttwo.refactoredsolitares.Planet[] planets = new assignmenttwo.refactoredsolitares.Planet[] {
+      new assignmenttwo.refactoredsolitares.Planet("Mercury", 2439),
+      new assignmenttwo.refactoredsolitares.Planet("Venus", 6051),
+      new assignmenttwo.refactoredsolitares.Planet("Earth", 6371),
+      new assignmenttwo.refactoredsolitares.Planet("Mars", 3389),
+      new assignmenttwo.refactoredsolitares.Planet("Jupiter", 69911),
+      new assignmenttwo.refactoredsolitares.Planet("Saturn", 58232),
+      new assignmenttwo.refactoredsolitares.Planet("Uranus", 25362),
+      new assignmenttwo.refactoredsolitares.Planet("Neptune", 24622)
+    };
+    System.out.println("  Planets:");
+    for (int i = 0; i < planets.length; i++) {
+      System.out.println("    " + planets[i]);
+    }
+    System.out.println("");
+
+    assignmenttwo.refactoredsolitares.Moon[] moons = new assignmenttwo.refactoredsolitares.Moon[] {
+      new assignmenttwo.refactoredsolitares.Moon("Moon", 1737),
+      new assignmenttwo.refactoredsolitares.Moon("Phobos", 12),
+      new assignmenttwo.refactoredsolitares.Moon("Io", 1821),
+      new assignmenttwo.refactoredsolitares.Moon("Europa", 1560),
+      new assignmenttwo.refactoredsolitares.Moon("Ganymede", 2634),
+      new assignmenttwo.refactoredsolitares.Moon("Callisto", 2410),
+      new assignmenttwo.refactoredsolitares.Moon("Mimas", 198),
+      new assignmenttwo.refactoredsolitares.Moon("Enceladus", 252),
+      new assignmenttwo.refactoredsolitares.Moon("Tethys", 533),
+      new assignmenttwo.refactoredsolitares.Moon("Dione", 561),
+      new assignmenttwo.refactoredsolitares.Moon("Rhea", 764),
+      new assignmenttwo.refactoredsolitares.Moon("Titan", 2575)
+    };
+    System.out.println("  Some moons:");
+    for (int i = 0; i < moons.length; i++) {
+      System.out.println("    " + moons[i]);
+    }
+    System.out.println("");
   }
 
   private void solarSytem() {
