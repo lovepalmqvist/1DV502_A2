@@ -55,21 +55,23 @@ public class App {
 
   private void heavenlyBody() {
 
-    assignmenttwo.refactoredsolitares.Star sun = new assignmenttwo.refactoredsolitares.Star("Sun", 696342);
+    assignmenttwo.refactoredsolitares.Star sun = 
+        new assignmenttwo.refactoredsolitares.Star("Sun", 696342);
     System.out.println("Solar System:");
     System.out.println("  " + sun);
     System.out.println("");
 
-    assignmenttwo.refactoredsolitares.Planet[] planets = new assignmenttwo.refactoredsolitares.Planet[] {
-      new assignmenttwo.refactoredsolitares.Planet("Mercury", 2439),
-      new assignmenttwo.refactoredsolitares.Planet("Venus", 6051),
-      new assignmenttwo.refactoredsolitares.Planet("Earth", 6371),
-      new assignmenttwo.refactoredsolitares.Planet("Mars", 3389),
-      new assignmenttwo.refactoredsolitares.Planet("Jupiter", 69911),
-      new assignmenttwo.refactoredsolitares.Planet("Saturn", 58232),
-      new assignmenttwo.refactoredsolitares.Planet("Uranus", 25362),
-      new assignmenttwo.refactoredsolitares.Planet("Neptune", 24622)
-    };
+    assignmenttwo.refactoredsolitares.Planet[] planets = 
+        new assignmenttwo.refactoredsolitares.Planet[] {
+          new assignmenttwo.refactoredsolitares.Planet("Mercury", 2439),
+          new assignmenttwo.refactoredsolitares.Planet("Venus", 6051),
+          new assignmenttwo.refactoredsolitares.Planet("Earth", 6371),
+          new assignmenttwo.refactoredsolitares.Planet("Mars", 3389),
+          new assignmenttwo.refactoredsolitares.Planet("Jupiter", 69911),
+          new assignmenttwo.refactoredsolitares.Planet("Saturn", 58232),
+          new assignmenttwo.refactoredsolitares.Planet("Uranus", 25362),
+          new assignmenttwo.refactoredsolitares.Planet("Neptune", 24622)
+        };
     System.out.println("  Planets:");
     for (int i = 0; i < planets.length; i++) {
       System.out.println("    " + planets[i]);

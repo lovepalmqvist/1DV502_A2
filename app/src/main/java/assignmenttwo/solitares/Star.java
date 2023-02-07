@@ -1,5 +1,9 @@
 package assignmenttwo.solitares;
 
+/**
+* .
+*/
+
 public class Star {
   
   private String name;

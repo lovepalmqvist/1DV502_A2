@@ -1,5 +1,9 @@
 package assignmenttwo.solitares;
 
+/**
+ * .
+ */
+
 public class Planet {
   
   private String name;
@@ -27,7 +31,8 @@ public class Planet {
 
   private void setAvgRadiusInKm(int radius) {
     if (radius < 2000 || radius > 200000) {
-      throw new IllegalArgumentException("Planet cannot be smaller than 2000km and not larger than 200000km");
+      throw new IllegalArgumentException(
+        "Planet cannot be smaller than 2000km and not larger than 200000km");
     }
     this.avgRadiusInKm = radius;
   }
