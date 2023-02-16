@@ -4,6 +4,9 @@
 
 package assignmenttwo;
 
+import assignmenttwo.solarsystem.HeavenlyBody;
+import java.util.Arrays;
+
 /**
  * This is the generated Hello World Greeting App.
  */
@@ -100,7 +103,87 @@ public class App {
   }
 
   private void solarSytem() {
-    
+    assignmenttwo.solarsystem.Star sun =
+        new assignmenttwo.solarsystem.Star("Sun", 696342);
+
+    var earth = sun.addPlanet("earth", 6371, 63710);
+
+    earth.addMoon("moon", 1737, 17370);
+
+
+    var mars = sun.addPlanet("mars", 3389, 33890);
+
+    mars.addMoon("phobos", 12, 120);
+    mars.addMoon("deimos", 6, 60);
+
+
+    var jupiter = sun.addPlanet("jupiter", 69911, 699110);
+
+    jupiter.addMoon("io", 1821, 18210);
+    jupiter.addMoon("europa", 1560, 15600);
+    jupiter.addMoon("ganymede", 2634, 26340);
+    jupiter.addMoon("callisto", 2410, 24100);
+
+
+    var saturn = sun.addPlanet("saturn", 58232, 582320);
+
+    saturn.addMoon("mimas", 198, 1980);
+    saturn.addMoon("enceladus", 252, 2520);
+    saturn.addMoon("tethys", 533, 5330);
+    saturn.addMoon("dione", 561, 5610);
+    saturn.addMoon("rhea", 764, 7640);
+    saturn.addMoon("titan", 2575, 25750);
+
+
+    System.out.println(sun.toString());
+  }
+
+  public void printHeavenlyBody(HeavenlyBody hb) {
+    System.out.println("Heavenly Body: " + hb.getName() + ", average radius "
+        + hb.getAvgRadiusInKm() + "km");
+  }
+
+  /**
+   * .
+   */
+
+  public void orderInHeaven() {
+    assignmenttwo.solarsystem.Star sun =
+        new assignmenttwo.solarsystem.Star("Sun", 696342);
+
+    var earth = sun.addPlanet("earth", 6371, 63710);
+
+    earth.addMoon("moon", 1737, 17370);
+
+
+    var mars = sun.addPlanet("mars", 3389, 33890);
+
+    mars.addMoon("phobos", 12, 120);
+    mars.addMoon("deimos", 6, 60);
+
+
+    var jupiter = sun.addPlanet("jupiter", 69911, 699110);
+
+    jupiter.addMoon("io", 1821, 18210);
+    jupiter.addMoon("europa", 1560, 15600);
+    jupiter.addMoon("ganymede", 2634, 26340);
+    jupiter.addMoon("callisto", 2410, 24100);
+
+
+    var saturn = sun.addPlanet("saturn", 58232, 582320);
+
+    saturn.addMoon("mimas", 198, 1980);
+    saturn.addMoon("enceladus", 252, 2520);
+    saturn.addMoon("tethys", 533, 5330);
+    saturn.addMoon("dione", 561, 5610);
+    saturn.addMoon("rhea", 764, 7640);
+    saturn.addMoon("titan", 2575, 25750);
+    HeavenlyBody[] heavenlyBodies = sun.getHeavenlyBodies();
+    Arrays.sort(heavenlyBodies);
+
+    for (HeavenlyBody hb : heavenlyBodies) {
+      printHeavenlyBody(hb);
+    }
   }
 
   /**
@@ -113,5 +196,6 @@ public class App {
     theApp.sunPlanetMoon();
     theApp.heavenlyBody();
     theApp.solarSytem();
+    theApp.orderInHeaven();
   }
 }
