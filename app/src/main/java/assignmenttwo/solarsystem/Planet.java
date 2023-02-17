@@ -14,7 +14,7 @@ public class Planet extends HeavenlyBody {
   * .
   */
 
-  public Planet(String name, int avgRadiusInKm, double avgOrbitRadiusInKm) {
+  protected Planet(String name, int avgRadiusInKm, double avgOrbitRadiusInKm) {
     super(name, avgRadiusInKm);
     if (avgOrbitRadiusInKm < 18000) {
       throw new IllegalArgumentException("Minimum orbit radius of a Planet is 18000km");
@@ -53,7 +53,7 @@ public class Planet extends HeavenlyBody {
     return planetarySystem;
   }
 
-  void checkAvgRadiusInKm(int radius) {
+  protected void checkAvgRadiusInKm(int radius) {
     if (radius < 2000 || radius > 200000) {
       throw new IllegalArgumentException(
         "Planet cannot be smaller than 2000km and not larger than 200000km");
@@ -71,42 +71,5 @@ public class Planet extends HeavenlyBody {
 
   public ArrayList<Moon> getMoons() {
     return new ArrayList<Moon>(moons);
-  }
-
-  /**
-   * .
-   */
-
-  public int compareTo(HeavenlyBody comp) {
-    int cmp = Double.compare(this.getAvgRadiusInKm(), comp.getAvgRadiusInKm());
-    if (cmp == 0) {
-      cmp = this.getName().compareTo(comp.getName());
-    }
-    return cmp;
-  }
-
-  /*
-   * Added because codeQuality fails otherwise.
-   */
-
-  @Override
-  public boolean equals(Object o) {
-    if (o == this) {
-      return true;
-    }
-    if (!(o instanceof Planet)) {
-      return false;
-    }
-    Planet other = (Planet) o;
-    return this.getName().equals(other.getName());
-  }
-
-  /*
-   * Added because codeQuality fails otherwise. Copied from gradle via terminal.
-   */
-
-  public int hashCode() { 
-    assert false : "hashCode not designed"; 
-    return 42; // any arbitrary constant will do 
   }
 }

@@ -46,7 +46,7 @@ public class Star extends HeavenlyBody {
   }
   
 
-  void checkAvgRadiusInKm(int radius) {
+  protected void checkAvgRadiusInKm(int radius) {
     if (radius < 16700) {
       throw new IllegalArgumentException("Star cannot be smaller than 16700km");
     }
@@ -62,42 +62,5 @@ public class Star extends HeavenlyBody {
       }
     }
     return result;
-  }
-
-  /**
-   * .
-   */
-
-  public int compareTo(HeavenlyBody comp) {
-    int cmp = Double.compare(this.getAvgRadiusInKm(), comp.getAvgRadiusInKm());
-    if (cmp == 0) {
-      cmp = this.getName().compareTo(comp.getName());
-    }
-    return cmp;
-  }
-
-  /*
-   * Added because codeQuality fails otherwise.
-   */
-
-  @Override
-  public boolean equals(Object o) {
-    if (o == this) {
-      return true;
-    }
-    if (!(o instanceof Star)) {
-      return false;
-    }
-    Star other = (Star) o;
-    return this.getName().equals(other.getName());
-  }
-
-  /*
-   * Added because codeQuality fails otherwise. Copied from gradle via terminal.
-   */
-
-  public int hashCode() { 
-    assert false : "hashCode not designed"; 
-    return 42; // any arbitrary constant will do 
   }
 }

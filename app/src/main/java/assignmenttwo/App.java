@@ -144,7 +144,7 @@ public class App {
   }
 
   /**
-   * .
+   * Orders the print by average radius.
    */
 
   public void orderInHeaven() {
@@ -178,6 +178,7 @@ public class App {
     saturn.addMoon("dione", 561, 5610);
     saturn.addMoon("rhea", 764, 7640);
     saturn.addMoon("titan", 2575, 25750);
+
     HeavenlyBody[] heavenlyBodies = sun.getHeavenlyBodies();
     Arrays.sort(heavenlyBodies);
 

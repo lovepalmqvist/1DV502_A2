@@ -1,5 +1,7 @@
 package assignmenttwo.solarsystem;
 
+import java.lang.Comparable;
+
 /**
  * .
  */
@@ -34,9 +36,18 @@ public abstract class HeavenlyBody implements Comparable<HeavenlyBody> {
     this.avgRadiusInKm = radius;
   }
 
-  abstract void checkAvgRadiusInKm(int radius);
+  protected abstract void checkAvgRadiusInKm(int radius);
 
   public String toString() {
     return name + ", average radius " + avgRadiusInKm + "km";
+  }
+
+  /**
+   * .
+   */
+
+  public int compareTo(HeavenlyBody comp) {
+    int cmp = Double.compare(this.getAvgRadiusInKm(), comp.getAvgRadiusInKm());
+    return cmp;
   }
 }
