@@ -28,7 +28,7 @@ public class App {
       new assignmenttwo.solitares.Planet("Saturn", 58232),
       new assignmenttwo.solitares.Planet("Uranus", 25362),
       new assignmenttwo.solitares.Planet("Neptune", 24622)
-    };
+      };
     System.out.println("  Planets:");
     for (int i = 0; i < planets.length; i++) {
       System.out.println("    " + planets[i]);
@@ -48,7 +48,7 @@ public class App {
       new assignmenttwo.solitares.Moon("Dione", 561),
       new assignmenttwo.solitares.Moon("Rhea", 764),
       new assignmenttwo.solitares.Moon("Titan", 2575)
-    };
+      };
     System.out.println("  Some moons:");
     for (int i = 0; i < moons.length; i++) {
       System.out.println("    " + moons[i]);
@@ -74,7 +74,7 @@ public class App {
           new assignmenttwo.refactoredsolitares.Planet("Saturn", 58232),
           new assignmenttwo.refactoredsolitares.Planet("Uranus", 25362),
           new assignmenttwo.refactoredsolitares.Planet("Neptune", 24622)
-        };
+          };
     System.out.println("  Planets:");
     for (int i = 0; i < planets.length; i++) {
       System.out.println("    " + planets[i]);
@@ -94,7 +94,7 @@ public class App {
       new assignmenttwo.refactoredsolitares.Moon("Dione", 561),
       new assignmenttwo.refactoredsolitares.Moon("Rhea", 764),
       new assignmenttwo.refactoredsolitares.Moon("Titan", 2575)
-    };
+      };
     System.out.println("  Some moons:");
     for (int i = 0; i < moons.length; i++) {
       System.out.println("    " + moons[i]);
