@@ -42,15 +42,14 @@ public class Planet extends HeavenlyBody {
   */
 
   public HeavenlyBody[] getHeavenlyBodies() {
-    HeavenlyBody[] planetarySystem = new HeavenlyBody[moons.size() + 1];
-    planetarySystem[0] = new Planet(this.getName(),
-    this.getAvgRadiusInKm(), this.avgOrbitRadiusInKm);
-    for (int i = 1; i <= moons.size(); i++) {
-      Moon moon = moons.get(i - 1);
-      planetarySystem[i] = new Moon(moon.getName(),
-      moon.getAvgRadiusInKm(), moon.getAvgOrbitRadiusInKm());
+    ArrayList<HeavenlyBody> planetmoons = new ArrayList<>();
+    planetmoons.add(new Planet(this.getName(),
+        this.getAvgRadiusInKm(), this.avgOrbitRadiusInKm));
+    for (Moon moon : moons) {
+      planetmoons.add(new Moon(moon.getName(),
+          moon.getAvgRadiusInKm(), moon.getAvgOrbitRadiusInKm()));
     }
-    return planetarySystem;
+    return planetmoons.toArray(new HeavenlyBody[0]);
   }
 
   protected void checkAvgRadiusInKm(int radius) {
@@ -67,9 +66,5 @@ public class Planet extends HeavenlyBody {
 
   public double getAvgOrbitRadiusInKm() {
     return avgOrbitRadiusInKm;
-  }
-
-  public ArrayList<Moon> getMoons() {
-    return new ArrayList<Moon>(moons);
   }
 }

@@ -34,12 +34,8 @@ public class Star extends HeavenlyBody {
     
     celestialBodies.add(new Star(this.getName(), this.getAvgRadiusInKm()));
     for (Planet planet : planets) {
-      celestialBodies.add(new Planet(planet.getName(), planet.getAvgRadiusInKm(),
-          planet.getAvgOrbitRadiusInKm()));
-      ArrayList<Moon> moons = planet.getMoons();
-      for (Moon moon : moons) {
-        celestialBodies.add(new Moon(moon.getName(), moon.getAvgRadiusInKm(),
-            moon.getAvgOrbitRadiusInKm()));
+      for (HeavenlyBody body : planet.getHeavenlyBodies()) {
+        celestialBodies.add(body);
       }
     }
     return celestialBodies.toArray(new HeavenlyBody[0]);
