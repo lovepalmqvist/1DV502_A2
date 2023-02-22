@@ -11,7 +11,7 @@ public class Moon extends HeavenlyBody {
    * .
    */
 
-  public Moon(String name, int avgRadiusInKm, double avgOrbitRadiusInKm) {
+  protected Moon(String name, int avgRadiusInKm, double avgOrbitRadiusInKm) {
     super(name, avgRadiusInKm);
     if (avgOrbitRadiusInKm < 60) {
       throw new IllegalArgumentException("Minimum orbit radius of a Moon is 60km");
