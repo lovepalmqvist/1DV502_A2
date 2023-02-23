@@ -4,7 +4,6 @@
 
 package assignmenttwo;
 
-import assignmenttwo.solarsystem.HeavenlyBody;
 import java.util.Arrays;
 
 /**
@@ -130,7 +129,12 @@ public class App {
     System.out.println(sun.toString());
   }
 
-  public void printHeavenlyBody(HeavenlyBody bodies) {
+  /**
+   * Prints orderInHeaven.
+   */
+
+  public void printHeavenlyBody(assignmenttwo.solarsystem.HeavenlyBody bodies) {
+
     System.out.println("Heavenly Body: " + bodies.getName() + ", average radius "
         + bodies.getAvgRadiusInKm() + "km");
   }
@@ -140,6 +144,7 @@ public class App {
    */
 
   public void orderInHeaven() {
+
     assignmenttwo.solarsystem.Star sun =
         new assignmenttwo.solarsystem.Star("Sun", 696342);
 
@@ -164,10 +169,10 @@ public class App {
     saturn.addMoon("rhea", 764, 7640);
     saturn.addMoon("titan", 2575, 25750);
 
-    HeavenlyBody[] heavenlyBodies = sun.getHeavenlyBodies();
+    assignmenttwo.solarsystem.HeavenlyBody[] heavenlyBodies = sun.getHeavenlyBodies();
     Arrays.sort(heavenlyBodies);
 
-    for (HeavenlyBody bodies : heavenlyBodies) {
+    for (assignmenttwo.solarsystem.HeavenlyBody bodies : heavenlyBodies) {
       printHeavenlyBody(bodies);
     }
   }

@@ -1,14 +1,14 @@
 package assignmenttwo.solarsystem;
 
 /**
- * .
+ * The class Moon.
  */
 
 public class Moon extends HeavenlyBody {
   private double avgOrbitRadiusInKm;
 
   /**
-   * .
+   * Constructor for Moon, checks orbits radius and sets it.
    */
 
   protected Moon(String name, int avgRadiusInKm, double avgOrbitRadiusInKm) {

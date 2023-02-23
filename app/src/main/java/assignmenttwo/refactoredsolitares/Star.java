@@ -1,7 +1,7 @@
 package assignmenttwo.refactoredsolitares;
 
 /**
- * .
+ * The class Star.
  */
 
 public class Star extends HeavenlyBody {
@@ -18,7 +18,7 @@ public class Star extends HeavenlyBody {
    * Checks if value for avgRadiusInKm is within accepted range.
    */
 
-  void checkAvgRadiusInKm(int radius) {
+  protected void checkAvgRadiusInKm(int radius) {
     if (radius < 16700) {
       throw new IllegalArgumentException("Star cannot be smaller than 16700km");
     }

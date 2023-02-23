@@ -3,7 +3,7 @@ package assignmenttwo.solarsystem;
 import java.lang.Comparable;
 
 /**
- * .
+ * The class HeavenlyBody.
  */
 
 public abstract class HeavenlyBody implements Comparable<HeavenlyBody> {
@@ -43,7 +43,7 @@ public abstract class HeavenlyBody implements Comparable<HeavenlyBody> {
   }
 
   /**
-   * .
+   * The compare method who compares the radius of all Heavenly bodies.
    */
 
   public int compareTo(HeavenlyBody comp) {

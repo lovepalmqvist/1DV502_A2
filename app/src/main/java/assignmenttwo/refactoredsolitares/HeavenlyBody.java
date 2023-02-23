@@ -1,7 +1,7 @@
 package assignmenttwo.refactoredsolitares;
 
 /**
- * .
+ * The class HeavenlyBody.
  */
 
 abstract class HeavenlyBody {
@@ -13,7 +13,7 @@ abstract class HeavenlyBody {
    * Sets values for name and avgRadiusInKm.
    */
 
-  public HeavenlyBody(String name, int avgRadiusInKm) {
+  protected HeavenlyBody(String name, int avgRadiusInKm) {
     setName(name);
     setAvgRadiusInKm(avgRadiusInKm);
   }
@@ -58,7 +58,7 @@ abstract class HeavenlyBody {
    * Self explanatory.
    */
 
-  abstract void checkAvgRadiusInKm(int radius);
+  protected abstract void checkAvgRadiusInKm(int radius);
 
   /**
    * Converts to a string and returns it.

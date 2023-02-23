@@ -3,11 +3,15 @@ package assignmenttwo.solarsystem;
 import java.util.ArrayList;
 
 /**
- * .
+ * The class Star.
  */
 
 public class Star extends HeavenlyBody {
   private ArrayList<Planet> planets;
+
+  /**
+   * Constructor for Star.
+   */
 
   public Star(String name, int avgRadiusInKm) {
     super(name, avgRadiusInKm);
@@ -15,7 +19,7 @@ public class Star extends HeavenlyBody {
   }
 
   /**
-   * .
+   * Adds all planets which belong to the star.
    */
 
   public Planet addPlanet(String name, int avgRadiusInKm, double avgOrbitRadiusInKm) {
@@ -25,11 +29,10 @@ public class Star extends HeavenlyBody {
   }
 
   /**
-   * .
+   * Returns array with all stars, planets and moons.
    */
 
   public HeavenlyBody[] getHeavenlyBodies() {
-    
     ArrayList<HeavenlyBody> celestialBodies = new ArrayList<>();
     
     celestialBodies.add(new Star(this.getName(), this.getAvgRadiusInKm()));
@@ -48,7 +51,10 @@ public class Star extends HeavenlyBody {
     }
   }
 
-  @Override
+  /**
+   * Returns print in a string of all objects.
+   */
+
   public String toString() {
     String result = "Star: " + this.getName() + ", average radius "
         + this.getAvgRadiusInKm() + "km\n";

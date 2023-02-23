@@ -3,7 +3,7 @@ package assignmenttwo.solarsystem;
 import java.util.ArrayList;
 
 /**
- * .
+ * The class Planet.
  */
 
 public class Planet extends HeavenlyBody {
@@ -11,7 +11,7 @@ public class Planet extends HeavenlyBody {
   private ArrayList<Moon> moons;
 
   /**
-  * .
+  * Constructor for Planet, checks orbits radius and sets it.
   */
 
   protected Planet(String name, int avgRadiusInKm, double avgOrbitRadiusInKm) {
@@ -24,7 +24,8 @@ public class Planet extends HeavenlyBody {
   }
 
   /**
-  * .
+  * Adds all moons which belongs to the planet.
+  * Also checks that moon isnt larger than half of planets size.
   */
 
   public Moon addMoon(String name, int avgRadiusInKm, double avgOrbitRadiusInKm) {
@@ -38,7 +39,7 @@ public class Planet extends HeavenlyBody {
   }
 
   /**
-  * .
+  * Returns array with all planets and moons.
   */
 
   public HeavenlyBody[] getHeavenlyBodies() {

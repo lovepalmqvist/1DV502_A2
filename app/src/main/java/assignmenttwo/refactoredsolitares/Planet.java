@@ -1,7 +1,7 @@
 package assignmenttwo.refactoredsolitares;
 
 /**
- * .
+ * The class Planet.
  */
 
 public class Planet extends HeavenlyBody {
@@ -18,7 +18,7 @@ public class Planet extends HeavenlyBody {
    * Checks if value for avgRadiusInKm is within accepted range.
    */
 
-  void checkAvgRadiusInKm(int radius) {
+  protected void checkAvgRadiusInKm(int radius) {
     if (radius < 2000 || radius > 200000) {
       throw new IllegalArgumentException(
         "Planet cannot be smaller than 2000km and not larger than 200000km");

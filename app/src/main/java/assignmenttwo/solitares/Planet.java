@@ -1,7 +1,7 @@
 package assignmenttwo.solitares;
 
 /**
- * .
+ * The class Planet.
  */
 
 public class Planet {
