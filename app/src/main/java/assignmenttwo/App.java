@@ -9,10 +9,10 @@ import java.util.Arrays;
 /**
  * This is the generated Hello World Greeting App.
  */
+
 public class App {
 
   private void sunPlanetMoon() {
-
     assignmenttwo.solitares.Star sun = new assignmenttwo.solitares.Star("Sun", 696342);
     System.out.println("Solar System:");
     System.out.println("  " + sun);
@@ -56,7 +56,6 @@ public class App {
   }
 
   private void heavenlyBody() {
-
     assignmenttwo.refactoredsolitares.Star sun = 
         new assignmenttwo.refactoredsolitares.Star("Sun", 696342);
     System.out.println("Solar System:");
@@ -134,7 +133,6 @@ public class App {
    */
 
   public void printHeavenlyBody(assignmenttwo.solarsystem.HeavenlyBody bodies) {
-
     System.out.println("Heavenly Body: " + bodies.getName() + ", average radius "
         + bodies.getAvgRadiusInKm() + "km");
   }
@@ -144,7 +142,6 @@ public class App {
    */
 
   public void orderInHeaven() {
-
     assignmenttwo.solarsystem.Star sun =
         new assignmenttwo.solarsystem.Star("Sun", 696342);
 
